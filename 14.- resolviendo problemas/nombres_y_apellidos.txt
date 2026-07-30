@@ -1,0 +1,12 @@
+los datos son: 
+nombre: lucas 
+apellido: dalto
+ ----------nombre: matias 
+apellido: zing
+ ----------nombre: santi 
+apellido: hierro
+ ----------nombre: pedro 
+apellido: sodio
+ ----------nombre: roberto 
+apellido: rojo
+ ----------
