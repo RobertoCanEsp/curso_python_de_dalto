@@ -6,7 +6,7 @@ nombre = "roberto"
 # definiendo una variable con cammel case
 nombreCompletoCammelCase = ""
 
-# definiendo una variable con snake case
+# definiendo una variable con snake case (recomendado por python)
 nombre_completo_snake_case = ""
 
 
@@ -14,7 +14,7 @@ nombre_completo_snake_case = ""
 print(nombre)
 
 
-# definicmos una nueva variable
+# definimos una nueva variable
 numero = 10
 numero += 3
 numero -= 1
